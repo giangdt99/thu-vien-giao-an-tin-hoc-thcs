@@ -1,0 +1,8 @@
+THƯ VIỆN GIÁO ÁN TIN HỌC THCS, PHIÊN BẢN 2.0
+
+Cách dùng ngoại tuyến: tải cả kho về, giải nén, nháy đúp vào index.html. Không cần Internet, không cần cài thêm gì.
+
+documents: giáo án Word và PDF; worksheets: phiếu học tập; exams: đề kiểm tra, ma trận, đáp án; slides: slide PowerPoint.
+
+Nhãn "Chưa duyệt" nghĩa là chưa có giáo viên xác nhận nội dung.
+Hình cắt từ sách giáo khoa thuộc quyền của nhà xuất bản và tác giả.

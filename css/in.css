@@ -1,0 +1,8 @@
+/* Bản in: A4, chỉ giữ nội dung */
+@page{size:A4;margin:16mm}
+:root,:root[data-theme=dark]{--mat:#fff;--mat2:#f0f3f1;--chu:#000;--phu:#444;--nen:#fff;--ke:#bbb;--ke-dam:#777;--cho-nen:#fff4d6;--cho:#5a3b00}
+body{display:block;background:#fff;color:#000;font-size:11.5pt;line-height:1.45}
+#ben,#dau,.duong,.dau-bai,.dau-de,.thanh-in,.tab,.truoc-sau,.ml,#bao,#phong-to{display:none!important}
+#noi{padding:0}.trang{display:block;max-width:none}.giay{border:0;padding:0}.cot-doc,.noi-dung{display:block}
+.bang{overflow:visible}.nhieu{min-width:0;font-size:8pt}tr,figure{break-inside:avoid}h2,h3,h4,thead{break-after:avoid}.trang-moi{break-before:page}
+.hinh{max-width:12cm}.hinh button{border:0}.hinh img{max-height:7cm}a{color:inherit;text-decoration:none}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
